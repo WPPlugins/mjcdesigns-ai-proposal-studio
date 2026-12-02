@@ -1,0 +1,18 @@
+MJC Designs AI Proposal Studio — Change History
+
+Version 1.0.0
+Type: Plugin Release
+
+Features
+1. A focused prompt panel in the Bricks editor with a searchable AI model selector, prompt presets, and up to 100 private WordPress chat messages per user and page, with a retry notice if chat saving fails.
+2. Capture of the latest saved Bricks version, private proposal previews, and confirmation before Apply, Reject, or overwrite. A draggable, resizable Change Review window compares the recorded saved and proposed designs, showing added, removed, edited, moved, and reordered elements with before/after setting values, category filters, expandable groups for multiple setting changes on one element, and paginated results. It requires no additional AI request and is available while the proposal preview remains available.
+3. A movable launcher, draggable panel, detachable prompt area, and six color themes saved to the WordPress account.
+4. Page-specific planning for recognized full-page requests and one optional reference image for visual guidance.
+5. Validation against registered Bricks controls, default desktop-to-mobile guidance against clipping and overflow, optional design and dynamic-data context, supported live query loops, static blog-card layouts, and extra coverage checks for sparse pages.
+6. An independent, draggable and resizable Activity window for action and error details, short error notices in chat, local timestamps, and unread activity counts. Minimizing the assistant also minimizes Activity, Change Review, and the detached prompt area.
+7. Stable chat updates that preserve open usage reports and controls during polling.
+8. Provider-reported request usage, Stop generating with prompt retention, shared identical control descriptions, text-size budgets, concurrent-generation protection, and incomplete-response handling.
+9. Specific planning diagnostics for missing fields, unreadable responses, incomplete sections, and returned versus required section counts, with retry guidance in Activity.
+10. A one-time recovery backup after Apply, a Refresh page action after applying or restoring, and availability checks for proposal and restore controls.
+11. A confirmed Clear data action for your private proposals, previews, recovery backups, and WordPress chat on the open page.
+12. A WordPress dashboard with a Quick Guide, Connector setup, and About, Capabilities, Privacy, Terms and Conditions, and FAQ pages, plus editable text for the WordPress Privacy Policy guide and personal data export and erasure support.

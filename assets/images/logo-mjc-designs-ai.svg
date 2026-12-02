@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="128" viewBox="0 0 520 128" role="img" aria-labelledby="title description">
+  <title id="title">MJC Designs AI</title>
+  <desc id="description">A staggered brick mark with a sparkle beside the MJC Designs AI wordmark.</desc>
+  <defs><linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7658cf"/><stop offset="1" stop-color="#4b328f"/></linearGradient></defs>
+  <g><rect x="3" y="3" width="122" height="122" rx="28" fill="url(#tile)"/><g fill="#fff" opacity=".97"><rect x="25" y="43" width="42" height="12" rx="4"/><rect x="71" y="43" width="22" height="12" rx="4"/><rect x="25" y="61" width="22" height="12" rx="4"/><rect x="51" y="61" width="42" height="12" rx="4"/><rect x="25" y="79" width="42" height="12" rx="4"/><rect x="71" y="79" width="22" height="12" rx="4"/></g><path d="m98 18 3.2 8.8L110 30l-8.8 3.2L98 42l-3.2-8.8L86 30l8.8-3.2z" fill="#bbb0e9"/></g>
+  <text x="150" y="80" fill="#fff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="39" font-weight="700" letter-spacing="-.9">MJC Designs<tspan fill="#bbb0e9" font-weight="600"> AI</tspan></text>
+</svg>

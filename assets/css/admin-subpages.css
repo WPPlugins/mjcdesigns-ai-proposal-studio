@@ -1,0 +1,310 @@
+.mjc-proposal-admin-subpage .mjc-proposal-admin-content {
+  max-width: 1100px;
+}
+.mjc-proposal-subpage-heading {
+  background: linear-gradient(115deg, #211b2e, #19181e);
+  border-radius: 15px;
+  margin-bottom: 16px;
+  padding: 30px 34px;
+}
+.mjc-proposal-subpage-eyebrow,
+.mjc-proposal-subpage-card-label {
+  color: #bda8e3;
+  display: block;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+.mjc-proposal-subpage-heading h1 {
+  color: #fff;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 680;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+.mjc-proposal-subpage-heading p {
+  color: #c9c3d3;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0 0 12px;
+  max-width: 700px;
+}
+.mjc-proposal-subpage-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.mjc-proposal-subpage-grid-terms {
+  grid-template-columns: minmax(0, 1fr);
+}
+.mjc-proposal-subpage-card {
+  background: #18181d;
+  border: 0;
+  border-radius: 12px;
+  min-width: 0;
+  padding: 24px 26px;
+}
+.mjc-proposal-subpage-card-wide {
+  grid-column: 1 / -1;
+}
+.mjc-proposal-subpage-card h2 {
+  color: #f6f5f8;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.35;
+  margin: 0 0 12px;
+}
+.mjc-proposal-subpage-card p {
+  color: #d2cfda;
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0 0 12px;
+}
+.mjc-proposal-subpage-card p:last-child {
+  margin-bottom: 0;
+}
+.mjc-proposal-capabilities-card {
+  overflow: hidden;
+  padding-bottom: 0;
+}
+.mjc-proposal-capabilities-card > p {
+  color: #aaa5b4;
+  margin-bottom: 19px;
+}
+.mjc-proposal-capabilities-table-wrap {
+  margin: 0 -26px;
+  overflow-x: auto;
+}
+.mjc-proposal-capabilities-table {
+  border-collapse: collapse;
+  min-width: 680px;
+  width: 100%;
+}
+.mjc-proposal-capabilities-table th {
+  background: #25212e;
+  color: #bda8e3;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 12px 16px;
+  text-align: left;
+  text-transform: uppercase;
+}
+.mjc-proposal-capabilities-table td {
+  border-top: 1px solid #302b38;
+  color: #d2cfda;
+  font-size: 12px;
+  line-height: 1.6;
+  padding: 13px 16px;
+  vertical-align: middle;
+}
+.mjc-proposal-capabilities-table tbody tr:hover td {
+  background: #211d29;
+}
+.mjc-proposal-capabilities-table td:first-child {
+  width: 145px;
+}
+.mjc-proposal-capabilities-table td:nth-child(2) {
+  width: 245px;
+}
+.mjc-proposal-abilities-table {
+  min-width: 940px;
+}
+.mjc-proposal-abilities-table td:first-child {
+  width: 130px;
+}
+.mjc-proposal-abilities-table td:nth-child(2) {
+  width: 245px;
+}
+.mjc-proposal-abilities-table td:nth-child(3) {
+  width: 125px;
+}
+.mjc-proposal-abilities-table td:last-child {
+  width: 85px;
+}
+.mjc-proposal-ability-name {
+  background: #302740;
+  border-radius: 5px;
+  color: #eee2ff;
+  display: inline-block;
+  font-size: 11px;
+  padding: 4px 6px;
+  white-space: nowrap;
+}
+.mjc-proposal-capability-category {
+  background: #302740;
+  border-radius: 999px;
+  color: #d8c6fb;
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 650;
+  padding: 4px 9px;
+  white-space: nowrap;
+}
+.mjc-proposal-capability-name {
+  align-items: center;
+  color: #f6f5f8;
+  display: inline-flex;
+  font-weight: 650;
+  gap: 10px;
+}
+.mjc-proposal-capability-name .dashicons {
+  align-items: center;
+  background: #312841;
+  border-radius: 8px;
+  color: #c7a9f7;
+  display: inline-flex;
+  flex: none;
+  font-size: 17px;
+  height: 30px;
+  justify-content: center;
+  width: 30px;
+}
+.mjc-proposal-subpage-list,
+.mjc-proposal-subpage-steps {
+  color: #d2cfda;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+  padding-left: 19px;
+}
+.mjc-proposal-subpage-list li,
+.mjc-proposal-subpage-steps li {
+  margin: 0 0 10px;
+  padding-left: 4px;
+}
+.mjc-proposal-subpage-list li:last-child,
+.mjc-proposal-subpage-steps li:last-child {
+  margin-bottom: 0;
+}
+.mjc-proposal-subpage-list li::marker,
+.mjc-proposal-subpage-steps li::marker {
+  color: #bda8e3;
+  font-weight: 700;
+}
+.mjc-proposal-subpage-list {
+  list-style: none;
+  padding-left: 0;
+}
+.mjc-proposal-subpage-list li {
+  padding-left: 19px;
+  position: relative;
+}
+.mjc-proposal-subpage-list li::before {
+  background: #bda8e3;
+  border-radius: 50%;
+  content: "";
+  height: 6px;
+  left: 1px;
+  position: absolute;
+  top: 0.65em;
+  width: 6px;
+}
+.mjc-proposal-subpage-list-columns {
+  columns: 2;
+  column-gap: 38px;
+}
+.mjc-proposal-subpage-list-columns li {
+  break-inside: avoid;
+}
+.mjc-proposal-provider-list a {
+  color: #cdb7fa;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.mjc-proposal-provider-list a:hover,
+.mjc-proposal-provider-list a:focus-visible {
+  color: #f3eaff;
+}
+.mjc-proposal-privacy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.mjc-proposal-faq-card > p {
+  color: #aaa5b4;
+  margin-bottom: 18px;
+}
+.mjc-proposal-faq-list {
+  display: grid;
+  gap: 9px;
+}
+.mjc-proposal-faq-item {
+  background: #211e29;
+  border: 0;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.mjc-proposal-faq-item summary {
+  align-items: center;
+  color: #f2edf8;
+  cursor: pointer;
+  display: flex;
+  font-size: 13px;
+  font-weight: 650;
+  gap: 16px;
+  justify-content: space-between;
+  list-style: none;
+  min-height: 45px;
+  padding: 12px 15px;
+}
+.mjc-proposal-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.mjc-proposal-faq-item summary::marker {
+  content: "";
+}
+.mjc-proposal-faq-item summary:hover,
+.mjc-proposal-faq-item summary:focus-visible {
+  background: #382d50;
+  outline: none;
+}
+.mjc-proposal-faq-item summary:focus-visible {
+  box-shadow: inset 0 0 0 2px #a98be9;
+}
+.mjc-proposal-faq-item summary span {
+  background: currentColor;
+  flex: none;
+  height: 14px;
+  mask: url("../images/icons/arrow-down.svg") center / contain no-repeat;
+  transition: transform 0.16s ease;
+  width: 14px;
+}
+.mjc-proposal-faq-item[open] summary span {
+  transform: rotate(180deg);
+}
+.mjc-proposal-faq-answer {
+  border-top: 1px solid #393342;
+  padding: 12px 15px 15px;
+}
+.mjc-proposal-faq-answer p {
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .mjc-proposal-subpage-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mjc-proposal-subpage-card-wide {
+    grid-column: auto;
+  }
+  .mjc-proposal-subpage-list-columns {
+    columns: 1;
+  }
+}
+@media (max-width: 480px) {
+  .mjc-proposal-subpage-heading {
+    padding: 22px 18px;
+  }
+  .mjc-proposal-subpage-card {
+    padding: 20px 18px;
+  }
+  .mjc-proposal-capabilities-card {
+    padding-bottom: 0;
+  }
+  .mjc-proposal-capabilities-table-wrap {
+    margin-left: -18px;
+    margin-right: -18px;
+  }
+}
